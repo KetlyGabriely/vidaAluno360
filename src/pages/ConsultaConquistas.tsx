@@ -96,12 +96,12 @@ function ConsultaConquistas() {
 
                             <thead>
                                 <tr>
-                                    <th>Titulo</th>
-                                    <th>Descricao</th>
+                                    <th>Título</th>
+                                    <th>Descrição</th>
                                     <th>Data da Conquista</th>
                                     <th>Categoria</th>
-                                    <th>Pontuacao</th>
-                                    <th>Nivel</th>
+                                    <th>Pontuação</th>
+                                    <th>Nível</th>
                                     <th>Ações</th>
                                 </tr>
                             </thead>
@@ -125,12 +125,6 @@ function ConsultaConquistas() {
 
                                             <td>{conquista.pontuacao}</td>
                                             <td>{conquista.nivel}</td>
-
-                                            <td>
-                                                <span className="alunos-status">
-                                                    {conquista.status}
-                                                </span>
-                                            </td>
 
                                             <td>
                                                 <div className="alunos-acoes">

@@ -84,7 +84,7 @@ function CadastroHobbies() {
 
                     <button
                         className="alunos-botao-voltar"
-                        onClick={() => navigate('/hobbies/consulta')}
+                        onClick={() => navigate('/hobbies')}
                     >
                         Consultar hobbies
                     </button>

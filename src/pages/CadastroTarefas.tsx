@@ -84,7 +84,7 @@ function CadastroTarefas() {
 
                     <button
                         className="alunos-botao-voltar"
-                        onClick={() => navigate('/tarefas/consulta')}
+                        onClick={() => navigate('/tarefas')}
                     >
                         Consultar tarefas
                     </button>

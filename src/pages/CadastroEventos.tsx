@@ -84,7 +84,7 @@ function CadastroEventos() {
 
                     <button
                         className="alunos-botao-voltar"
-                        onClick={() => navigate('/eventos/consulta')}
+                        onClick={() => navigate('/eventos')}
                     >
                         Consultar eventos
                     </button>

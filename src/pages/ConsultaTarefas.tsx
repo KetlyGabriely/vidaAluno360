@@ -96,10 +96,10 @@ function ConsultaTarefas() {
 
                             <thead>
                                 <tr>
-                                    <th>Titulo</th>
-                                    <th>Descricao</th>
-                                    <th>Materia</th>
-                                    <th>dataEntrega</th>
+                                    <th>Título</th>
+                                    <th>Descrição</th>
+                                    <th>Matéria</th>
+                                    <th>Data de Entrega</th>
                                     <th>Prioridade</th>
                                     <th>Status</th>
                                     <th>Ações</th>

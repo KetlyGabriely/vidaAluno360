@@ -84,7 +84,7 @@ function CadastroConquista() {
 
                     <button
                         className="alunos-botao-voltar"
-                        onClick={() => navigate('/conquistas/consulta')}
+                        onClick={() => navigate('/conquistas')}
                     >
                         Consultar conquistas
                     </button>
@@ -114,7 +114,7 @@ function CadastroConquista() {
                         />
 
                         <input
-                            type="text"
+                            type="date"
                             placeholder="Data da conquista"
                             value={dataConquista}
                             onChange={(e) => setDataConquista(e.target.value)}

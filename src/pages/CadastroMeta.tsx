@@ -84,7 +84,7 @@ function CadastroMeta() {
 
                     <button
                         className="alunos-botao-voltar"
-                        onClick={() => navigate('/metas/consulta')}
+                        onClick={() => navigate('/metas')}
                     >
                         Consultar metas
                     </button>

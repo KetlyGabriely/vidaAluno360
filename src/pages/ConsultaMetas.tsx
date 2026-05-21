@@ -96,8 +96,8 @@ function ConsultaMetas() {
 
                             <thead>
                                 <tr>
-                                    <th>Titulo</th>
-                                    <th>Descricao</th>
+                                    <th>Título</th>
+                                    <th>Descrição</th>
                                     <th>Categoria</th>
                                     <th>Prazo</th>
                                     <th>Progresso</th>

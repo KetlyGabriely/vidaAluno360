@@ -97,10 +97,10 @@ function ConsultaEventos() {
                             <thead>
                                 <tr>
                                     <th>Nome</th>
-                                    <th>Descricao</th>
+                                    <th>Descrição</th>
                                     <th>Local</th>
                                     <th>Data</th>
-                                    <th>Horario</th>
+                                    <th>Horário</th>
                                     <th>Tipo</th>
                                     <th>Ações</th>
                                 </tr>

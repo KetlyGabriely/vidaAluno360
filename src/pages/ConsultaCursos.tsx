@@ -97,10 +97,10 @@ function ConsultaCursos() {
                             <thead>
                                 <tr>
                                     <th>Nome</th>
-                                    <th>Instituicao</th>
-                                    <th>Carga Horaria</th>
-                                    <th>Area</th>
-                                    <th>Nivel</th>
+                                    <th>Instituição</th>
+                                    <th>Carga Horária</th>
+                                    <th>Área</th>
+                                    <th>Nível</th>
                                     <th>Status</th>
                                     <th>Ações</th>
                                 </tr>

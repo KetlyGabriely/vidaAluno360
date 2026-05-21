@@ -100,7 +100,7 @@ function ConsultaHobbies() {
                                     <th>Categoria</th>
                                     <th>Plataforma</th>
                                     <th>Tempo Semanal</th>
-                                    <th>Nivel Habilidade</th>
+                                    <th>Nível Habilidade</th>
                                     <th>Status</th>
                                     <th>Ações</th>
                                 </tr>
